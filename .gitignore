@@ -1,0 +1,17 @@
+node_modules/
+web/node_modules/
+web/.next/
+web/out/
+web/test-results/
+web/.env*
+
+firebase-admin-key.json
+*.pem
+.DS_Store
+web/AGENTS.md
+web/CLAUDE.md
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
